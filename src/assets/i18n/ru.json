@@ -1,0 +1,22 @@
+{
+  "widgets": {
+    "todoList": {
+      "table": {
+        "header": {
+          "name": "Наименование",
+          "completed": "Выполнено",
+          "delete": "Удалить"
+        }
+      },
+      "addTodoPlaseholder": "Введите наименование"
+    }
+  },
+  "shared": {
+    "loading": "Загрузка...",
+    "noData": "Нет данных",
+    "buttons": {
+      "add": "Добавить",
+      "delete": "Удалить"
+    }
+  }
+}

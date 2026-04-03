@@ -1,0 +1,35 @@
+{
+  "todo": [
+    {
+      "name": "Изучить JavaScript",
+      "isCompleted": true,
+      "id": "HvN0Z5Z9nug"
+    },
+    {
+      "name": "Изучить HTML",
+      "isCompleted": true,
+      "id": "IF_wCpyL8QU"
+    },
+    {
+      "name": "Изучить CSS",
+      "isCompleted": true,
+      "id": "Jj0lyKyKbiE"
+    },
+    {
+      "name": "Изучить CI/CD: Автоматизация тестирования и деплоя",
+      "isCompleted": false,
+      "id": "5HoS8I5qzts"
+    },
+    {
+      "name": "Webpack/Vite: сборка проектов",
+      "isCompleted": false,
+      "id": "Ogo0M6QysPE"
+    },
+    {
+      "name": "MVC, MVVM, Flux: архитектурные шаблоны для разделения ответственности в приложениях",
+      "isCompleted": false,
+      "id": "XACt8vn4eKo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

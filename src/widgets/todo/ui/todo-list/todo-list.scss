@@ -1,0 +1,30 @@
+.todo-table {
+  border: 1px solid var(--color-secondary);
+
+  .completed-row {
+    text-decoration: line-through;
+    color: var(--color-secondary);
+  }
+
+  .mat-mdc-cell,
+  .mat-mdc-header-cell {
+    vertical-align: middle;
+  }
+}
+
+.add-todo-container {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+  border-radius: 4px;
+
+  input {
+    flex: 1;
+    min-width: 0;
+  }
+
+  button {
+    white-space: nowrap;
+  }
+}
+
