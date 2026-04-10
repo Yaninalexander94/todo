@@ -1,14 +1,38 @@
 {
   "widgets": {
-    "todoList": {
+    "usersList": {
       "table": {
         "header": {
-          "name": "Наименование",
-          "completed": "Выполнено",
-          "delete": "Удалить"
+          "login": "Логин",
+          "email": "Почта",
+          "name": "Имя",
+          "surname": "Фамилия",
+          "position": "Должность",
+          "isBlocked": "Заблокирован"
         }
       },
-      "addTodoPlaseholder": "Введите наименование"
+      "userItem": {
+        "name": "Имя",
+        "surname": "Фамилия",
+        "login": "Логин",
+        "email": "Почта",
+        "position": "Должность",
+        "status": {
+          "title": "Статус",
+          "blocked": {
+            "title": "Заблокирован",
+            "action": "Разблокировать"
+          },
+          "unblocked": {
+            "title": "Активен",
+            "action": "Заблокировать"
+          }
+        }
+      },
+      "addUser": {
+        "title": "Новый пользователь",
+        "button": "Добавить пользователя"
+      }
     }
   },
   "shared": {
@@ -16,7 +40,13 @@
     "noData": "Нет данных",
     "buttons": {
       "add": "Добавить",
-      "delete": "Удалить"
+      "delete": "Удалить",
+      "close": "Закрыть",
+      "save": "Сохранить"
+    },
+    "validation": {
+      "required": "Обязательное поле",
+      "invalidEmail": "Некорректный email"
     }
   }
 }

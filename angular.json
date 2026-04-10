@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "todo": {
+    "users": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -35,7 +35,7 @@
               "src/assets/images/sprite.svg"
             ],
             "styles": [
-              "src/styles.scss",
+              "src/styles.scss"
             ]
           },
           "configurations": {
@@ -66,10 +66,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "todo:build:production"
+              "buildTarget": "users:build:production"
             },
             "development": {
-              "buildTarget": "todo:build:development"
+              "buildTarget": "users:build:development"
             }
           },
           "defaultConfiguration": "development"

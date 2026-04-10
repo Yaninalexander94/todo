@@ -1,1 +1,1 @@
-export * from './json-db.constants';
+export * from './backend-url.constants';

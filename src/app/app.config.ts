@@ -6,7 +6,7 @@ import { StoreDevtoolsModule } from '@ngrx/store-devtools';
 import { TranslateCompiler, TranslateLoader, TranslateModule, TranslateService } from '@ngx-translate/core';
 import { TranslateMessageFormatCompiler } from 'ngx-translate-messageformat-compiler';
 import { appInitializerFactory, HttpLoaderFactory } from '../main';
-import { TODO_REDUCER, TODO_REDUCER_NODE } from '../widgets';
+import { USERS_REDUCER, USERS_REDUCER_NODE } from '../widgets';
 
 import { routes } from './app.routes';
 
@@ -36,7 +36,7 @@ export const appConfig: ApplicationConfig = {
     },
     importProvidersFrom(
       StoreModule.forRoot({}, {}),
-      StoreModule.forFeature(TODO_REDUCER_NODE, TODO_REDUCER),
+      StoreModule.forFeature(USERS_REDUCER_NODE, USERS_REDUCER),
       StoreDevtoolsModule.instrument({maxAge: 25}),
     ),
   ],

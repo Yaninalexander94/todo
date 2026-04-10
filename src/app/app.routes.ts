@@ -1,19 +1,19 @@
 import { Routes } from '@angular/router';
-import { todoRoutes } from '../pages';
+import { usersRoutes } from '../pages';
 
 export const routes: Routes = [
   {
     path: '',
-    redirectTo: 'todo',
+    redirectTo: 'users',
     pathMatch: 'full',
   },
   {
-    path: 'todo',
-    children: todoRoutes,
+    path: 'users',
+    children: usersRoutes,
   },
   {
     path: '**',
-    redirectTo: 'todo',
+    redirectTo: 'users',
     pathMatch: 'full',
   },
 ];

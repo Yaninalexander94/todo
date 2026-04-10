@@ -1,13 +1,12 @@
 {
-  "name": "todo",
-  "version": "0.0.0",
+  "name": "users",
+  "version": "0.0.1",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test",
-    "serve-json": "json-server --watch db.json"
+    "test": "ng test"
   },
   "private": true,
   "packageManager": "npm@10.5.0",
@@ -23,7 +22,6 @@
     "@ngrx/store-devtools": "^21.0.1",
     "@ngx-translate/core": "15.0.0",
     "@ngx-translate/http-loader": "8.0.0",
-    "json-server": "^1.0.0-beta.5",
     "material-icons": "^1.13.14",
     "ngx-translate-messageformat-compiler": "7.0.0",
     "rxjs": "~7.8.0",
